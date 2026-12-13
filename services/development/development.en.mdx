@@ -1,0 +1,59 @@
+---
+title: Development
+type: Service
+order: 2
+visibility: public
+
+previewImage: images/development.webp
+details1: Websites & Apps
+details2: Service
+---
+
+<ImageGridSection>
+    <ImageGridContent layout="2-1">
+        <ImageGridItem
+            src="/images/code-2.webp"
+            alt="Black-and-white photo: two people working on laptops at a meeting table."
+            height={70}
+        />
+        <ImageGridItem
+            src="/images/iphone-mockup.webp"
+            alt="iPhone showing the Sparefroh chatbot: the 3D Sparefroh answers questions about money and finance."
+            height={70}
+            mobileHeight={50}
+        />
+    </ImageGridContent>
+</ImageGridSection>
+
+<ContentSection title="Development" id="entwicklung">
+    <ContentTitle>
+        From design to code: we build{" "}
+        <span className="font-accent">fast</span> websites, web apps and
+        mobile apps.
+    </ContentTitle>
+    <ContentText>
+        Depending on the project, we go with custom development using Next.js and a headless CMS, or with no-code tools like Framer and WordPress. What matters is what fits you: your product should load fast, work on every device and grow with your business – and you manage the content yourself, without having to call us for every text change.
+    </ContentText>
+    {/* TODO (Inhaber): Zeile "App-Technologien" mit dem tatsächlichen App-Stack ergänzen. */}
+    <ContentTable withBody>
+        <ContentTableRow>
+            <ContentTableHeader>Web technologies</ContentTableHeader>
+            <ContentTableData>Next.js, Storyblok</ContentTableData>
+        </ContentTableRow>
+        <ContentTableRow>
+            <ContentTableHeader>No-code tools</ContentTableHeader>
+            <ContentTableData>Framer, WordPress</ContentTableData>
+        </ContentTableRow>
+    </ContentTable>
+</ContentSection>
+
+<ImageGridSection>
+    <ImageGridContent layout="1">
+        <ImageGridItem
+            src="/images/code-1.webp"
+            alt="Laptop with an open code editor on a light-colored desk."
+            height={70}
+            mobileHeight={40}
+        />
+    </ImageGridContent>
+</ImageGridSection>
